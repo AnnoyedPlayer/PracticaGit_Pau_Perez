@@ -5,7 +5,7 @@ namespace PracticaGit_Pau_Perez
     {
         static void Main(string[] args)
         {
-            Persona persona = new Persona("Pau Perez Callejon");
+            Persona persona = new Persona("Pau Perez Callejon",22);
             Salutador salutador = new Salutador();
             salutador.Saluda(persona);
         }
