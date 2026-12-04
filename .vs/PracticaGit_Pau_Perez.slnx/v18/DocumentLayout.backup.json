@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\paubr\\source\\repos\\PracticaGit_Pau_Perez\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0392D72F-B771-4020-BB55-5A8771FDBB5C}|PracticaGit_Pau_Perez\\PracticaGit_Pau_Perez.csproj|c:\\users\\paubr\\source\\repos\\practicagit_pau_perez\\practicagit_pau_perez\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0392D72F-B771-4020-BB55-5A8771FDBB5C}|PracticaGit_Pau_Perez\\PracticaGit_Pau_Perez.csproj|solutionrelative:practicagit_pau_perez\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0392D72F-B771-4020-BB55-5A8771FDBB5C}|PracticaGit_Pau_Perez\\PracticaGit_Pau_Perez.csproj|c:\\users\\paubr\\source\\repos\\practicagit_pau_perez\\practicagit_pau_perez\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0392D72F-B771-4020-BB55-5A8771FDBB5C}|PracticaGit_Pau_Perez\\PracticaGit_Pau_Perez.csproj|solutionrelative:practicagit_pau_perez\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0392D72F-B771-4020-BB55-5A8771FDBB5C}|PracticaGit_Pau_Perez\\PracticaGit_Pau_Perez.csproj|c:\\users\\paubr\\source\\repos\\practicagit_pau_perez\\practicagit_pau_perez\\salutador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0392D72F-B771-4020-BB55-5A8771FDBB5C}|PracticaGit_Pau_Perez\\PracticaGit_Pau_Perez.csproj|solutionrelative:practicagit_pau_perez\\salutador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Salutador.cs",
+              "DocumentMoniker": "C:\\Users\\paubr\\source\\repos\\PracticaGit_Pau_Perez\\PracticaGit_Pau_Perez\\Salutador.cs",
+              "RelativeDocumentMoniker": "PracticaGit_Pau_Perez\\Salutador.cs",
+              "ToolTip": "C:\\Users\\paubr\\source\\repos\\PracticaGit_Pau_Perez\\PracticaGit_Pau_Perez\\Salutador.cs",
+              "RelativeToolTip": "PracticaGit_Pau_Perez\\Salutador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T15:21:33.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\paubr\\source\\repos\\PracticaGit_Pau_Perez\\PracticaGit_Pau_Perez\\Persona.cs",
+              "RelativeDocumentMoniker": "PracticaGit_Pau_Perez\\Persona.cs",
+              "ToolTip": "C:\\Users\\paubr\\source\\repos\\PracticaGit_Pau_Perez\\PracticaGit_Pau_Perez\\Persona.cs",
+              "RelativeToolTip": "PracticaGit_Pau_Perez\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T15:20:39.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\paubr\\source\\repos\\PracticaGit_Pau_Perez\\PracticaGit_Pau_Perez\\Program.cs",
+              "RelativeDocumentMoniker": "PracticaGit_Pau_Perez\\Program.cs",
+              "ToolTip": "C:\\Users\\paubr\\source\\repos\\PracticaGit_Pau_Perez\\PracticaGit_Pau_Perez\\Program.cs*",
+              "RelativeToolTip": "PracticaGit_Pau_Perez\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T15:20:06.709Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

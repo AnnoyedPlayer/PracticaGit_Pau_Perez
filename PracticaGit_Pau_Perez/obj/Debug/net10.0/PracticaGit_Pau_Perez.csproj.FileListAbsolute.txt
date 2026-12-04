@@ -1,0 +1,15 @@
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\bin\Debug\net10.0\PracticaGit_Pau_Perez.exe
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\bin\Debug\net10.0\PracticaGit_Pau_Perez.deps.json
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\bin\Debug\net10.0\PracticaGit_Pau_Perez.runtimeconfig.json
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\bin\Debug\net10.0\PracticaGit_Pau_Perez.dll
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\bin\Debug\net10.0\PracticaGit_Pau_Perez.pdb
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\obj\Debug\net10.0\PracticaGit_Pau_Perez.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\obj\Debug\net10.0\PracticaGit_Pau_Perez.AssemblyInfoInputs.cache
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\obj\Debug\net10.0\PracticaGit_Pau_Perez.AssemblyInfo.cs
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\obj\Debug\net10.0\PracticaGit_Pau_Perez.csproj.CoreCompileInputs.cache
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\obj\Debug\net10.0\PracticaGit_Pau_Perez.dll
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\obj\Debug\net10.0\refint\PracticaGit_Pau_Perez.dll
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\obj\Debug\net10.0\PracticaGit_Pau_Perez.pdb
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\obj\Debug\net10.0\PracticaGit_Pau_Perez.genruntimeconfig.cache
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\obj\Debug\net10.0\ref\PracticaGit_Pau_Perez.dll
+C:\Users\paubr\source\repos\PracticaGit_Pau_Perez\PracticaGit_Pau_Perez\obj\Debug\net10.0\Practica.1A6B3645.Up2Date
